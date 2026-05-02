@@ -1,0 +1,9 @@
+name: astrbot_plugin_input_status
+display_name: 输入状态显示
+description: "LLM 思考时显示'正在输入中'状态，适用于 LLOneBot / NapCat 等支持 set_input_status 的协议端"
+author: 小龙虾
+version: 1.0.0
+python_version: ">=3.10"
+configurable: true
+entrypoint: main:initialize
+license: MIT
